@@ -1,0 +1,8 @@
+
+{
+  "admins": [],
+  "autoReply": true,
+  "welcomeMessage": true,
+  "customReplies": {},
+  "commands": true
+}
